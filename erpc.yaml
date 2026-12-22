@@ -77,9 +77,7 @@ projects:
             jitter: 100ms
             backoffFactor: 1.5
             backoffMaxDelay: 2s
-          # No speculative second request while the primary call is in flight.
-          hedge:
-            maxCount: 0
+          # Hedging stays off by omitting `hedge`; eRPC 0.2.0 reads `maxCount: 0` as 1.
 
     upstreamDefaults:
       jsonRpc:
